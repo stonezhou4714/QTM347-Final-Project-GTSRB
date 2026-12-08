@@ -1,0 +1,2 @@
+model,components,neighbors,validation_macro_f1,accuracy,macro_f1,macro_precision,macro_recall,pca_fit_seconds,knn_fit_seconds,prediction_seconds,test_samples
+PCA + KNN,200,3,0.5114768738156833,0.5367379255740301,0.48412751073495314,0.5182517505787992,0.4735278955026175,26.537414833,0.00865266699999978,1.102227667000001,12630
