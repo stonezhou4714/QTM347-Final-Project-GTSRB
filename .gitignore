@@ -1,0 +1,12 @@
+# Preprocessed arrays and raw images are too large for GitHub; regenerate with preprocess.py
+data/*.npz
+GTSRB/
+archive*/
+cnn_run/*.pt
+
+# EDA figures and summaries are small: keep data/eda/ and data/gtsrb_split.csv
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

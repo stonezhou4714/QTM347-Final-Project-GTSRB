@@ -1,0 +1,35 @@
+{
+  "classes": 43,
+  "images": {
+    "train": 31379,
+    "validation": 7830,
+    "test": 12630
+  },
+  "tracks": {
+    "train": 1046,
+    "validation": 261
+  },
+  "tracks_shared_by_train_and_validation": 0,
+  "images_per_class_in_Train_csv": {
+    "min": 210,
+    "max": 2250,
+    "fewest_classes": [
+      0,
+      19,
+      37
+    ],
+    "most_class": 2
+  },
+  "original_size": {
+    "min_side": 25,
+    "max_side": 243,
+    "median_width": 43.0,
+    "median_height": 43.0
+  },
+  "brightness_mean_pixel": {
+    "min": 7.2529296875,
+    "median": 77.78548177083333,
+    "max": 249.27962239583334,
+    "share_below_50": 0.268587271742248
+  }
+}
