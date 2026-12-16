@@ -1,6 +1,6 @@
 # Traffic Sign Classification: PCA + KNN vs. a CNN on GTSRB
 
-**Team:** Evan, Jaeyu, Ryan, Yunshi · DATASCI 347, Fall 2026
+**Team:** Evan, Jaeyu, Ryan, Yunshi
 
 ## Abstract
 
